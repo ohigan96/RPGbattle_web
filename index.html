@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+    <title>⚔️RPGバトルシミュレーター</title>
+</head>
+
+<body>
+    <h1>
+        <img src="img/sword_longsword_red.png" alt="タイトル画像" style="height: 24px;"/>RPGバトルシミュレーター</h1>
+    <div id="startMenu" style="display: block;">
+        <input type="text" id="playerInput" placeholder="あなたの名前を入力" />
+        <button onclick="startGame()">ゲーム開始</button>
+        <button onclick="showInstructions()">操作方法を見る</button>
+        <button onclick="showEnemyList()">敵一覧を見る</button>
+        <button onclick="showCharacterList()">キャラクター一覧を見る</button>
+        <br>
+        <label for="characterSelect" id="charSl">キャラクターを選んでね：</label>
+        <select id="characterSelect">
+            <option value="">選択してください</option>
+            <option value="warrior">⚔️ 戦士（HP高い）</option>
+            <option value="rogue">🦹 盗賊（攻撃高い）</option>
+            <option value="mage">🧙 魔法使い（バランス型）</option>
+        </select>
+    </div>
+
+    <div id="gameUI" style="display: none;">
+
+        <div class="statusBox">
+            <p><span id="playerName"></span>のキャラクター：<span id="charClassLabel">---</span></p>
+            <p>
+                <strong>👤 プレイヤー:</strong>
+            <span id="playerName"></span>
+            HP: <span id="playerHP"></span>
+            </p>
+            <div class="playerStatus">
+                <img id="characterImagePlayer" src="" alt="キャラ画像" style="max-height: 60px; display: none;" />
+                <div class="hp-bar">
+                    <div id="playerHPBar" class="bar-fill high" style="width: 100%;">100%</div>
+                </div>
+            </div>
+        </div>
+        <div class="statusBox">
+            <p>
+                <strong>👾 敵:</strong>
+                <span id="enemyName"></span>
+                HP: <span id="enemyHP"></span>
+            </p>
+            <div class="enemyStatus">
+                <img id="characterImageEnemy" src="" alt="キャラ画像" style="max-height: 60px; display: none;" />
+                <div class="hp-bar">
+                    <div id="enemyHPBar" class="bar-fill high" style="width: 100%;">100%</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- プレイヤーが選択 -->
+        <button onclick="playerAttack()">攻撃する</button>
+        <button onclick="defendAction()">防御する</button>
+        <button id="potionButton" onclick="usePotion()">ポーション</button>
+    </div>
+
+    <div id="logPanel" style="display: none;">
+        <h3>📜 現在の戦闘ログ</h3>
+        <div id="battleLog" class="logBox"></div>
+    </div>
+
+    <div id="restartMenu" style="display: none;">
+        <button onclick="restartGame()">もう一度プレイする</button>
+        <button onclick="downloadSessionLog()">ログを保存する</button>
+    </div>
+    
+    <div id="sessionLogPanel" style="display: none;">
+    </div>
+
+    <div id="instructionsPanel" style="display: none;">
+    </div>
+
+    <div id="enemyListPanel" style="display: none;">
+    </div>
+
+    <div id="characterListPanel" style="display: none;">
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

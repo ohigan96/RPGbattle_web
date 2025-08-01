@@ -1,0 +1,244 @@
+body {
+    background-color: #f4f4f4;
+    font-family: sans-serif;
+    padding-top: 16px;
+    padding-left: 60px;
+    padding-right: 70px;
+}
+
+button {
+    margin: 6px;
+    padding: 8px 16px;
+    cursor: pointer;
+    background-color: #eee;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background-color 0.3s;
+    border: 1px solid #8da0b6;
+}
+
+button:hover {
+    background-color: #ddd;
+}
+
+input {
+    margin: 1px;
+    padding: 0 0.5rem;
+    font-size: 0.875rem;
+    line-height: 2.3;
+    border-radius: 0.2rem;
+    color: #495057;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #ced4da;
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+.bar-fill.high {
+    background-color: #4caf50;
+}
+
+.bar-fill.mid {
+    background-color: #ff9800;
+}
+
+.bar-fill.low {
+    background-color: #f44336;
+}
+
+.bar-fill {
+    border-radius: 5px;
+    text-align: center;
+    color: #ffffff;
+    line-height: 30px;
+    font-weight: bold;
+    transition: width 0.3s, background-color 0.3s;
+}
+
+.hp-bar {
+    flex-grow: 1;
+    background-color: #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.statusBox {
+    margin-bottom: 10px;
+}
+
+#instructionsPanel {
+    width: 60%;
+    background-color: #e0ffe0;
+    border-left: 6px solid #89c997;
+    padding-left: 30px;
+    padding-bottom: 8px;
+    margin-top: 14px;
+    border-radius: 8px;
+    white-space: pre-wrap;
+}
+
+#enemyListPanel {
+    width: 60%;
+    background-color: #e0efff;
+    border-left: 6px solid #88b5d3;
+    padding-left: 30px;
+    margin-top: 14px;
+    padding-bottom: 30px;
+    border-radius: 8px;
+    white-space: pre-wrap;
+}
+
+
+.logBox {
+    background-color: #ffffff;
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #8da0b6;
+    border-radius: 8px;
+    max-height: 200px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+}
+
+#sessionLogPanel pre {
+    font-size: 14px;
+    border-radius: 8px;
+    background-color: #ffffff;
+    padding: 14px;
+    border-left: 6px solid #8da0b6;
+    white-space: pre-wrap;
+    margin-bottom: 10px;
+    line-height: 2.0;
+}
+
+#characterSelect {
+    height: 30px;
+    margin: 1px;
+    font-size: 0.875rem;
+    line-height: 2.3;
+    border-radius: 0.2rem;
+    color: #495057;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #ced4da;
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+.playerStatus {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.enemyStatus {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#characterListPanel {
+    width: 60%;
+    background-color: #FEE7E7;
+    border-left: 6px solid #f09199;
+    padding-left: 30px;
+    margin-top: 14px;
+    padding-bottom: 30px;
+    border-radius: 8px;
+    white-space: pre-wrap;
+}
+
+@media screen and (max-width: 767px) {
+    body {
+        box-sizing: border-box;
+        width: 100%;
+        overflow-x: hidden;
+        padding: 14px 24px;
+    }
+
+    h1 {
+        margin: 4px 20px;
+        font-size: 18px;
+    }
+
+    body {
+        font-size: 12px;
+    }
+
+    .character-panel {
+        width: 100%;
+    }
+
+    .character-panel img {
+        max-width: 100%;
+    }
+
+    button {
+        font-size: 12px;
+        width: 80%;
+    }
+
+    #instructionsPanel,
+    #enemyListPanel,
+    #characterListPanel {
+        width: 80%;
+        padding: 16px;
+    }
+
+    #gameUI {
+        /* padding: 0 0 10; */
+        max-width: 800px;
+        margin: 10 auto;
+        width: 100%;
+    }
+
+    #gameUI {
+        text-align: left;
+    }
+
+    #startMenu button {
+        margin: 4px 20px;
+    }
+
+    #charSl,
+    #characterSelect {
+        font-size: 12px;
+        width: 80%;
+        margin: 4px 20px;
+    }
+
+    input {
+        font-size: 12px;
+        width: 75%;
+        margin: 4px 20px;
+    }
+
+    h3 {
+        margin: 0 10px;
+    }
+    #gameUI button {
+        display: block;
+        width: 90%;
+        margin: 8px auto;
+    }
+
+    #logPanel {
+        width: calc(100% - 44px);
+        padding: 12px;
+        box-sizing: border-box;
+        text-align: left;
+        /* margin: 0 30px 0 10px; */
+    }
+
+    .logBox {
+        width: 100%;
+        /* width: calc(100% - 44px); */
+        /* padding-right: 20px; */
+        text-align: left;
+        margin: 0 10px 0 10px;
+    }
+
+    #sessionLogPanel {
+        width: 80%;
+        padding: 0 0 0 20px;
+    }
+}
